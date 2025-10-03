@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Tracker — Movie Details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen">
+
+  <!-- Navbar -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand-link">
+        <span class="brand-icon">
+          <i class="fa-solid fa-film" aria-hidden="true"></i>
+        </span>
+        <span class="brand-text">Movie Tracker</span>
+      </a>
+       <span class="visually-hidden">Navigate to the movie details page</span>
+      <nav>
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="watchlist.html" class="nav-btn">Watchlist</a>
+        <a href="watched.html" class="nav-btn">Watched</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Movie Details -->
+  <main>
+    <div class="back-btn-container">
+      <button onclick="history.back()" class="back-btn">
+   <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+    Back
+    <span class="visually-hidden">Go back to the previous page</span>
+    </button>
+    </div>
+    
+    <section id="movieDetails" class="details-container" aria-live="polite">
+        <!-- Details will be dynamically loaded here -->
+    </section>
+  </main>
+   <footer aria-label="Page Footer">
+        <p>&copy; 2025 Movie Tracker. All rights reserved.</p>
+    </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
